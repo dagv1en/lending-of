@@ -1,0 +1,542 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Manrope", sans-serif;
+}
+
+.container{
+    max-width: 1400px;
+    width: 100%;
+    /* display: wrap; */
+    margin: 0 auto;
+}
+
+a{
+    text-decoration: none;
+}
+
+.modalWindow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #222c2c78;
+    overflow-y: hidden;
+    z-index: 1000;
+    display: none;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .modalBackground {
+    background-color: #595E61;
+    width: 800px;
+    min-height: 500px;
+    border-radius: 25px;
+  }
+
+  .modalClose {
+    display: flex;
+    justify-content: end;
+    cursor: pointer;
+    padding: 20px;
+  }
+
+.modal{
+   display: flex;
+   justify-content: space-evenly;
+   flex-wrap: wrap;
+}
+
+.modalApplicationTitle {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #CEE7EB;
+}
+
+.modalApplication {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+.modalApplicationInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+}
+
+  .modalApplicationText {
+    font-size: 24px;
+    line-height: 1.4;
+    margin-bottom: 40px;
+    color: #CEE7EB;
+}
+
+
+  .modalApplicationBtn{
+    margin: 0  auto;
+    margin-top: 57px;
+    background-color: #CEE7EB;
+    display: flex;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: 400;
+    padding: 15px;
+    padding-right: 50px;
+    padding-left: 50px;
+    color: #595E61;
+    border: none;
+    border-radius: 90px;
+    cursor: pointer;
+    font-family: "Manrope", sans-serif;
+  }
+
+  .modalApplicationBtn:hover {
+    transform: scale(1.02);
+    background-color: #b0d4d9;
+}
+
+  .modalApplicationInfoText {
+    width: 60%;
+    padding: 12px 20px;
+    border: 2px solid #CEE7EB;
+    border-radius: 8px;
+    background: none;
+    color: #CEE7EB;
+    font-size: 20px;
+}
+
+.modalApplicationInfoText::placeholder {
+    color: #CEE7EB;
+    opacity: 0.8;
+}
+
+.modalApplicationPrivacyPolicy{
+  font-size: 14px;
+  font-weight: 200;
+  color: #CEE7EB;
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 3%;
+  margin-top: 0;
+  margin-left: 5%;
+
+}
+
+hr {
+    display: none; 
+}
+
+.headerInner{
+    background-color: #595E61;
+    height: 77px;
+}
+
+.headerInfo{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.headerLogo{
+display: flex;
+align-items: center;
+}
+
+.headerLogoText{
+font-weight: 700;
+font-size: 40px;
+color: #CEE7EB;
+margin-left: 10px;
+}
+
+.navElement:last-child{
+    margin-right: 0px;
+}
+
+.navElement{
+    font-weight: 300;
+    font-size: 24px;
+    color: #CEE7EB;
+    text-decoration: underline;
+    margin-right: 30px;
+
+}
+
+.introBg{
+    background-image: url(image/intruha.png);
+    width: 100%;
+    height: 945px;
+    background-size: cover;
+}
+
+.introTitle{
+    font-weight: 700;
+    font-size: 64px;
+    color: #595E61;
+    margin-left: 10%;
+    margin-bottom: 5%;
+    /* margin-top: 5%; */
+    padding-top: 5%;
+}
+
+.introText{
+    font-weight: 300;
+    font-size: 24px;
+    color: #595E61;
+    margin-left: 10%;
+    margin-bottom: 5%;
+
+
+
+}
+
+.introBtn{
+font-family: "Manrope", sans-serif;
+background-color: #595E61;
+color: #CEE7EB;
+font-weight: 300;
+font-size: 24px;
+border-radius: 45px;
+border: none;
+padding: 15px;
+padding-left: 30px;
+padding-right: 30px;
+margin-left: 10%;
+margin-top: 5%;
+}
+
+/* about */
+
+.aboutTitle{
+font-weight: 700;
+font-size: 34px;
+color: #595E61;
+text-align: center;
+}
+
+.aboutInfo{
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: space-around;
+}
+
+.aboutBg{
+background-color: #CEE7EB;
+width: 616px;
+min-height: 220px;
+border-radius: 45px;
+padding: 2%;
+}
+
+.aboutBg-aboutBg{
+background-color: #CEE7EB;
+width: 743px;
+min-height: 220px;
+border-radius: 45px;
+padding: 2%;
+display: flex;
+
+}
+
+.aboutText{
+font-weight: 400;
+font-size: 24px;
+color: #595E61;
+}
+
+.aboutImg{
+ width: 473px;
+ height: 265px;
+ margin: 10px;
+}
+
+.aboutLine{
+    margin: 2% auto;
+}
+
+.aboutAdvantages{
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+}
+.aboutAdvantagesBg{
+    background-color: #595E61;
+    border-radius: 50px;
+    width: 297px;
+    height: 99px;
+    padding: 5px;
+    margin: 10px;
+}
+
+.aboutAdvantagesText{
+font-weight: 400;
+font-size: 20px;
+color: #CEE7EB;
+text-align: center;
+}
+
+.aboutAdvantagesText:hover{
+    color: #595E61;
+    transition: 0.5s;
+}
+
+.aboutAdvantagesBg:hover{
+    background-color: #CEE7EB;
+    transition: 0.5s;
+}
+
+/*  */
+
+.arendaTitle{
+font-weight: 700;
+font-size: 36px;
+color: #595E61;
+text-align: center;
+}
+
+.arendaJilya{
+display: flex;
+flex-wrap: wrap;
+/* justify-content: space-between; */
+justify-content: center;
+justify-content: space-around;
+}
+
+.arendaJilyaCard{
+display: flex;
+}
+
+.arendaJilyaCardBg{
+background-color: #CEE7EB;
+border-radius: 25px;
+padding: 10px;
+margin-bottom: 45px;
+}
+.arendaJilyaCardTitle{
+    font-weight: 500;
+    font-size: 32px;
+    color: #595E61;
+    text-align: center;
+}
+
+.arendaJilyaCardInfo{
+display: flex;
+align-items: center;
+justify-content: space-evenly;
+margin-bottom: 30px;
+}
+
+.arendaJilyaCardImg{
+width: 40%;
+height: 40%;
+}
+
+.arendaJilyaCardText{
+font-weight: 200;
+font-size: 20px;
+color: #595E61;
+width: 313px;
+}
+
+.arendaJilyaCardBtn{
+font-family: "Manrope", sans-serif;
+background-color: #595E61;
+color: #CEE7EB;
+font-weight: 300;
+font-size: 24px;
+border-radius: 45px;
+border: none;
+padding: 15px;
+padding-left: 30px;
+padding-right: 30px;
+margin: 20px auto;
+display: flex;
+justify-content:center ;
+}
+
+
+/* контакты */
+
+
+.contactTitle{
+    font-weight: 700;
+    font-size: 36px;
+    color: #595E61;
+    text-align: center;
+}
+
+.contactInfo{
+display: flex;
+flex-wrap: wrap;
+justify-content: space-evenly;
+align-items: center;
+}
+
+.contactBg{
+    background-color: #595E61;
+    width: 30%;
+    height: 20%;
+    border-radius: 45px;
+    padding: 15px;
+
+}
+
+.contactCallTitle{
+    font-weight: 300;
+    font-size: 40px;
+    color: #595E61;
+    text-align: left;
+}
+
+.contactCallNumber{
+    font-weight: 200;
+    font-size: 36px;
+    color: #595E61;
+    text-align: left;
+}
+
+.contactCallMail{
+    font-weight: 200;
+    font-size: 36px;
+    color: #595E61;
+    text-align: left;
+}
+
+.contactMessTitle{
+    font-weight: 200;
+    font-size: 32px;
+    color: #CEE7EB;
+    text-align: center;
+}
+
+.contactMessImg{
+display: flex;
+justify-content: center;
+justify-content: space-evenly;
+}
+
+/* FOOTER*/
+
+.footerInner{
+background-color: #595E61;
+min-height: 280px;
+padding-bottom: 10px;
+}
+
+.footerContainer{
+ display: flex;
+ flex-wrap: wrap;
+ flex-direction: column;
+ justify-content: space-around;
+}
+
+.footerLogo{
+display: flex;
+justify-content: center;
+align-items: center;
+padding-top: 50px;
+}
+
+.footerLogoText{
+color: #CEE7EB;
+font-weight: 700;
+font-size: 64px;
+/* text-align: center; */
+}
+
+.footerInfo{
+ display: flex;
+ align-items: end;
+justify-content: space-around;
+}
+
+.footerCopyright{
+display: flex;
+align-items: center;
+/* justify-content: start; */
+margin-bottom: 30px;
+}
+
+.footerCopyrigtText{
+ color: #CEE7EB;
+ font-weight: 200;
+ font-size: 20px;
+ margin-left: 5px;
+}
+
+.footerCall{
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+}
+
+.footerCallNomer{
+    font-weight: 200;
+    font-size: 36px;
+    color: #CEE7EB;
+}
+
+.footerCallMail{
+    font-weight: 200;
+    font-size: 36px;
+    color: #CEE7EB;
+    margin-left: 30px;
+}
+
+
+@media screen and (max-width: 820px){
+    nav{display: none;}
+    .arendaJilyaCardImg{display: none;}
+    .aboutAdvantages{justify-content: center;}
+    .footerInner{display: none;}
+}
+
+/* Добавь в конец файла */
+.toast {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  padding: 15px 25px;
+  border-radius: 8px;
+  color: white;
+  z-index: 10000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  opacity: 0;
+  transition: opacity 0.3s, transform 0.3s;
+  font-size: 16px;
+  max-width: 90%;
+  text-align: center;
+}
+
+.toast.success {
+  background: #4CAF50;
+}
+
+.toast.error {
+  background: #f44336;
+}
+
+.modalWindow {
+  /* Добавь это для правильного позиционирования */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto; /* Добавляем скролл внутри модалки */
+}
+
+/* Предотвращаем скролл основного контента при открытой модалке */
+body.modal-open {
+  overflow: hidden;
+}
+
+
+    

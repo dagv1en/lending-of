@@ -1,0 +1,161 @@
+/* Общие стили админки */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Manrope", sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.container {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Шапка админки */
+.headerInner {
+    background-color: #595E61;
+    height: 80px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.headerInfo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.headerLogo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.headerLogoText {
+    font-weight: 700;
+    font-size: 28px;
+    color: #CEE7EB;
+}
+
+.headerInnerBackToPage {
+    font-size: 18px;
+    color: #CEE7EB;
+    background: #4a4f52;
+    padding: 8px 20px;
+    border-radius: 45px;
+    transition: all 0.3s ease;
+}
+
+.headerInnerBackToPage:hover {
+    background: #3d4143;
+    transform: translateY(-2px);
+}
+
+/* Таблица */
+.adminHead {
+    display: grid;
+    grid-template-columns: 80px repeat(4, 1fr);
+    background: #595E61;
+    color: #CEE7EB;
+    padding: 15px 20px;
+    font-weight: bold;
+    margin-top: 30px;
+    border-radius: 15px 15px 0 0;
+    gap: 15px;
+}
+
+.adminbody {
+    display: grid;
+    border: 1px solid #ddd;
+    border-top: none;
+    border-radius: 0 0 15px 15px;
+    overflow: hidden;
+}
+
+.adminRow {
+    display: grid;
+    grid-template-columns: 80px repeat(4, 1fr);
+    padding: 15px 20px;
+    gap: 15px;
+}
+
+.adminRow:nth-child(even) {
+    background-color: #CEE7EB;
+    color: #595E61;
+}
+
+.adminRow:nth-child(odd) {
+    background-color: #e9f4f6;
+    color: #595E61;
+}
+
+.adminColumn {
+    display: flex;
+    align-items: center;
+}
+
+/* Фильтры */
+.filters {
+    display: flex;
+    gap: 15px;
+    margin: 30px 0;
+    padding: 20px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.filters input, .filters select {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* Кнопки */
+button {
+    padding: 8px 15px;
+    background: #f44336;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #d32f2f;
+    transform: translateY(-2px);
+}
+
+/* Адаптивность */
+@media (max-width: 992px) {
+    .adminHead, .adminRow {
+        grid-template-columns: 60px repeat(2, 1fr);
+    }
+    
+    .adminColumn:nth-child(4), .adminColumn:nth-child(5) {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .filters {
+        flex-direction: column;
+    }
+    
+    .adminHead, .adminRow {
+        grid-template-columns: 50px 1fr;
+    }
+    
+    .adminColumn:nth-child(3) {
+        display: none;
+    }
+}

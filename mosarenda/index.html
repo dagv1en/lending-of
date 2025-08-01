@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="SVG/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>МосАренда</title>
+</head>
+<body>
+
+    <div class="modalWindow">
+        <div class="modalBackground">
+            <div class="modalClose"><img src="SVG/crosshair.png" alt=""></div>
+            <div class="modal">
+                <div class="modalApplication">
+                    <h1 class="modalApplicationTitle">Заявка на бронь</h1>
+                    <p class="modalApplicationText">После обработки заявки, с вами свяжутся наши специалисты</p>
+                </div>
+                <form class="modalApplicationInfo" action="submit.php" method="POST">
+                    <input class="modalApplicationInfoText" type="text" name="first_name"  placeholder="Имя" required>
+                    <input class="modalApplicationInfoText" type="text" name="last_name" placeholder="Фамилия" required>
+                    <input class="modalApplicationInfoText" type="email" name="email" placeholder="Почта" required>
+                    <input class="modalApplicationInfoText" type="tel" name="phone" placeholder="Номер телефона" required >
+                    <button class="modalApplicationBtn" type="submit">Отправить</button>
+                </form>
+</div>
+<a href="#" class="modalApplicationPrivacyPolicy"><span style="text-decoration: underline;">Политика конфиденциальности</span></a>
+        </div>
+    </div>
+
+    <header>
+        <div class="headerInner">
+            <div class="container">
+                <div class="headerInfo">
+
+                    <div class="headerLogo">
+                        <img class="headerLogoImg" src="SVG/logo.svg" alt="">
+                        <div class="headerLogoText">МосАренда</div>
+                    </div>
+                    <nav>
+                        <a class="navElement" href="#">Главная</a>
+                        <a class="navElement" href="#about">О компании</a>
+                        <a class="navElement" href="#arenda">Аренда</a>
+                        <a class="navElement" href="#contacts\">Контакты</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+        <div class="introBg" id="main">
+        <div class="introInfo">
+  <div class="introTitle">МосАренда-сдача квартир в аренду</div>
+  <div class="introText">Арендуйте свой дом мечты с комфортом и надёжностью. <br>Откройте мир возможностей аренды в Москве для вас и <br>вашей семьи. </div>
+            <button class="introBtn" id="mainButton">Забронировать</button>
+</div>
+        </div>
+        </div>
+    </div>
+    </header>
+    <section class="about" id="about">
+        <div class="container">
+        <h1 class="aboutTitle">О компании</h1>
+        <hr class="aboutLine" size="2px" color="#CEE7EB" width="100%">
+        <div class="aboutInfo">
+            <div class="aboutBg">
+                <div class="aboutText">Мы стремимся сделать процесс аренды <br>
+                    недвижимости максимально удобным и <br>
+                    комфортным для наших клиентов, поэтому <br>
+                    постоянно работаем над улучшением качества <br>
+                    предоставляемых услуг и расширением <br>
+                    ассортимента предложений.</div>
+            </div>
+            <img class="aboutImg" src="image/aimg1.png" alt="">
+
+            <hr class="aboutLine" size="2px" color="#CEE7EB" width="100%"> 
+
+            <img class="aboutImg" src="image/aimg2.png" alt="">
+            <div class="aboutBg-aboutBg">
+                <div class="aboutText">Компания «МосАренда» была основана в 2020 году и <br>
+                    специализируется на предоставлении услуг аренды <br>
+                    недвижимости в Москве. Мы предлагаем широкий <br>
+                    выбор объектов для краткосрочной и долгосрочной <br>
+                    аренды, а также помощь в поиске идеального <br>
+                    варианта для ваших потребностей.</div>
+            </div>
+        </div>
+
+        <hr class="aboutLine" size="2px" color="#CEE7EB" width="100%">
+        <div class="aboutAdvantages">
+            <div class="aboutAdvantagesBg">
+                <p class="aboutAdvantagesText">большой выбор объектов <br>недвижимости</p>
+            </div>
+            <div class="aboutAdvantagesBg">
+                <p class="aboutAdvantagesText">индивидуальный подход к <br> каждому клиенту</p>
+            </div>
+            <div class="aboutAdvantagesBg">
+                <p class="aboutAdvantagesText">безопасность и <br> 
+                    прозрачность сделки</p>
+            </div>
+            <div class="aboutAdvantagesBg">
+                <p class="aboutAdvantagesText">круглосуточная поддержка <br> клиентов</p>
+            </div>
+        </div>
+        <hr class="aboutLine" size="2px" color="#CEE7EB" width="100%">
+    </div>
+    </section>
+    <section class="arenda" id="arenda">
+        <div class="container">
+            <h1 class="arendaTitle">Аренда</h1>
+            <div class="arendaJilya">
+                <div class="arendaJilyaCard">
+                    <div class="arendaJilyaCardBg">
+                        <p class="arendaJilyaCardTitle">Квартира на Патриках</p>
+                <div class="arendaJilyaCardInfo">
+                    <img class="arendaJilyaCardImg" src="image/jilye1.png" alt="">
+                    <div class="arendaJilyaCardText">Квартира на Патриарших прудах <br>
+                         расположена в историческом <br>районе Москвы. 
+                         Её общая<br> площадь —124 м². 
+                        В квартире есть <br> современная кухня, <br>
+                        уютнаягостиная с камином, <br>спальня и две ванные комнаты. <br>
+                        Окна выходят на пруд. В<br> интерьере 
+                         использованы <br>натуральные  материалы.
+                    </div>
+                    </div> 
+                        <button class="arendaJilyaCardBtn">Забронировать</button>
+                    </div> 
+                </div>
+
+                <div class="arendaJilyaCard">
+                    <div class="arendaJilyaCardBg">
+                        <p class="arendaJilyaCardTitle">Квартира на Остоженке</p>
+                <div class="arendaJilyaCardInfo">
+                    <img class="arendaJilyaCardImg" src="image/jilye2.png" alt="">
+                    <div class="arendaJilyaCardText">Дизайнерская квартира на <br>Остоженке, <br>расположенная в клубном <br> доме «Актуальный дом». 
+                        <br>Площадь составляет 172 м². <br>В квартире есть три спальни, кухня <br> гостиная, гостевой санузел, <br>
+                        гардеробная и постирочная. <br>Вид из окон <br>открывается на Зачатьевский <br>монастырь и здание МИД..
+                    </div>
+                    </div> 
+                        <button class="arendaJilyaCardBtn" id="arendaJilyaCardBtn">Забронировать</button>
+                    </div> 
+                </div>
+                <div class="arendaJilyaCard">
+                    <div class="arendaJilyaCardBg">
+                        <p class="arendaJilyaCardTitle">Квартира в Хамовниках</p>
+                <div class="arendaJilyaCardInfo">
+                    <img class="arendaJilyaCardImg" src="image/jilye3.png" alt="">
+                    <div class="arendaJilyaCardText">Квартира в Хамовниках <br>расположена в жилом <br>комплексе <br>«Дом в Хамовниках». <br>
+                        Здание было построено <br>в 2009 году <br>и находится в Центральном <br>административном округе <br>Москвы. 
+                        В пешей доступности от дома <br>расположены станции метро <br>«Смоленская» и <br>«Саввинская набережная».
+                    </div>
+                    </div> 
+                        <button class="arendaJilyaCardBtn" id="arendaJilyaCardBtn1">Забронировать</button>
+                    </div> 
+                </div>
+                <div class="arendaJilyaCard">
+                    <div class="arendaJilyaCardBg">
+                        <p class="arendaJilyaCardTitle">Квартира на Пресненке</p>
+                <div class="arendaJilyaCardInfo">
+                    <img class="arendaJilyaCardImg" src="image/jilye4.png" alt="">
+                    <div class="arendaJilyaCardText">
+                        Квартира в Пресненском районе Москвы <br>расположена в элитном жилом комплексе с развитой инфраструктурой <br>и удобным транспортным сообщением. 
+                        Она имеет панорамный вид на город, высокие потолки и выполнена в современном стиле. 
+                        В квартире есть несколько спален, гостиная, кухня, столовая и ванные комнаты.
+                    </div>
+                    </div> 
+                        <button class="arendaJilyaCardBtn" id="arendaJilyaCardBtn2">Забронировать</button>
+                    </div> 
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <h1 class="contactTitle">Контакты</h1>
+            <div class="contactInfo">
+                <div class="contactCall">
+                    <p class="contactCallTitle">Свяжитесь с нами:</p>
+                    <p class="contactCallNumber">8(800)-555-35-35</p>
+                    <p class="contactCallMail">MocArenda@mail.ru</p>
+                </div>
+                <div class="contactBg">
+                        <div class="contactMess">
+                            <p class="contactMessTitle">Наши соц. сети</p>
+                    <div class="contactMessImg">
+                        <a href="#"><img src="SVG/youtube.svg" alt=""></a>
+                        <a href="#"><img src="SVG/telegram.svg" alt=""></a>
+                        <a href="#"><img src="SVG/vk.svg" alt=""></a>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footerInner">
+            <div class="container">
+                <div class="footerContainer">
+                    <div class="footerLogo">
+                        <img class="footerLogoImg" src="SVG/logo.svg" alt="" width="70px" height="70px">
+                        <div class="footerLogoText">МосАренда</div>
+                    </div>
+                    <div class="footerInfo">
+                        <div class="footerCall">
+                            <p class="footerCallNomer">8(800)-555-35-35</p>
+                            <p class="footerCallMail">MocArenda@mail.ru</p>
+                        </div>
+                    </div>
+                    <div class="footerCopyright">
+                        <img class="footerCopyrightLogo" src="SVG/copyright.svg" alt="">
+                        <div class="footerCopyrigtText">МосАренда</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

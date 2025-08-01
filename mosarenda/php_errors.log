@@ -1,0 +1,24 @@
+[31-May-2025 02:19:51 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ваш_логин'@'localhost' (using password: YES) in C:\xampp\htdocs\mosarenda\admin.php:15
+Stack trace:
+#0 C:\xampp\htdocs\mosarenda\admin.php(15): mysqli->__construct('localhost', '\xD0\xB2\xD0\xB0\xD1\x88_\xD0\xBB\xD0\xBE\xD0\xB3\xD0\xB8...', Object(SensitiveParameterValue), 'mos_arenda')
+#1 {main}
+  thrown in C:\xampp\htdocs\mosarenda\admin.php on line 15
+[31-May-2025 02:19:55 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ваш_логин'@'localhost' (using password: YES) in C:\xampp\htdocs\mosarenda\admin.php:15
+Stack trace:
+#0 C:\xampp\htdocs\mosarenda\admin.php(15): mysqli->__construct('localhost', '\xD0\xB2\xD0\xB0\xD1\x88_\xD0\xBB\xD0\xBE\xD0\xB3\xD0\xB8...', Object(SensitiveParameterValue), 'mos_arenda')
+#1 {main}
+  thrown in C:\xampp\htdocs\mosarenda\admin.php on line 15
+[31-May-2025 02:20:02 Europe/Berlin] PHP Fatal error:  Uncaught Error: Undefined constant "ADMIN_PASSWORD_HASH" in C:\xampp\htdocs\mosarenda\login.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\mosarenda\login.php on line 12
+[31-May-2025 02:20:21 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ваш_логин'@'localhost' (using password: YES) in C:\xampp\htdocs\mosarenda\admin.php:15
+Stack trace:
+#0 C:\xampp\htdocs\mosarenda\admin.php(15): mysqli->__construct('localhost', '\xD0\xB2\xD0\xB0\xD1\x88_\xD0\xBB\xD0\xBE\xD0\xB3\xD0\xB8...', Object(SensitiveParameterValue), 'mos_arenda')
+#1 {main}
+  thrown in C:\xampp\htdocs\mosarenda\admin.php on line 15
+[31-May-2025 02:20:59 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ваш_логин'@'localhost' (using password: YES) in C:\xampp\htdocs\mosarenda\admin.php:14
+Stack trace:
+#0 C:\xampp\htdocs\mosarenda\admin.php(14): mysqli->__construct('localhost', '\xD0\xB2\xD0\xB0\xD1\x88_\xD0\xBB\xD0\xBE\xD0\xB3\xD0\xB8...', Object(SensitiveParameterValue), 'mos_arenda')
+#1 {main}
+  thrown in C:\xampp\htdocs\mosarenda\admin.php on line 14
